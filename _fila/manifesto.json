@@ -1,299 +1,448 @@
 {
- "conta": "criptopure",
+ "conta": "player2.ia",
  "conta_id": "17841450833445332",
  "fuso": "America/Sao_Paulo",
  "itens": [
   {
-   "id": "01",
-   "data": "2026-11-16",
+   "id": "F05",
+   "data": "2026-12-09",
    "slot": "feed12",
    "tipo": "carrossel",
    "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/chatbot-nao-preve/01.jpg",
-    "https://criptopure.kairolopes.com.br/chatbot-nao-preve/02.jpg",
-    "https://criptopure.kairolopes.com.br/chatbot-nao-preve/03.jpg",
-    "https://criptopure.kairolopes.com.br/chatbot-nao-preve/04.jpg",
-    "https://criptopure.kairolopes.com.br/chatbot-nao-preve/05.jpg",
-    "https://criptopure.kairolopes.com.br/chatbot-nao-preve/06.jpg",
-    "https://criptopure.kairolopes.com.br/chatbot-nao-preve/07.jpg",
-    "https://criptopure.kairolopes.com.br/chatbot-nao-preve/08.jpg"
+    "https://criptopure.kairolopes.com.br/p2/F05/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F05/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F05/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F05/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F05/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F05/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F05/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F05/slide08.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chatbot-nao-preve/01.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chatbot-nao-preve/02.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chatbot-nao-preve/03.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chatbot-nao-preve/04.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chatbot-nao-preve/05.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chatbot-nao-preve/06.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chatbot-nao-preve/07.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chatbot-nao-preve/08.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F05/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F05/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F05/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F05/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F05/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F05/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F05/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F05/slide08.jpg"
    ],
-   "legenda": "Chatbot não prevê preço. Ele só soa convincente.\nPerguntar \"qual cripto vai subir?\" devolve texto plausível, não previsão. O uso útil é outro: cole um dado que você checou e peça resumo, comparação e perguntas que ele responde.\nPeça sempre que a IA cite a linha de cada número e informe quantas linhas leu. Depois confira 2 números na fonte.\nQual pergunta você já fez ao chatbot e se arrependeu? Conta nos comentários.\n\nConteúdo educacional e opinativo. Não é recomendação de investimento. Cripto envolve risco de perda total.\n\n#ia #cripto #inteligenciaartificial #criptomoedas #chatbot",
-   "sha256": "0e304e52931f3c992d7c2f5f2a7fd6d916bf38c02a66a921605a6578b91f5edb"
+   "legenda": "Dez clássicos, um placar. Quantos você zerou de verdade? Vale contar só os que terminou, sem trapaça.\n\nAnos de lançamento segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Pac-Man | https://en.wikipedia.org/wiki/Super_Mario_Bros. | https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game) | https://en.wikipedia.org/wiki/Metroid_(video_game) | https://en.wikipedia.org/wiki/Mega_Man_(video_game) | https://en.wikipedia.org/wiki/Contra_(video_game) | https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game) | https://en.wikipedia.org/wiki/Street_Fighter_II | https://en.wikipedia.org/wiki/Donkey_Kong_Country | https://en.wikipedia.org/wiki/Final_Fantasy_VII\nPost sem imagens de terceiros: só texto.\n\nQuantos você marcou? Salve para refazer o teste daqui a um ano e compartilhe com quem diz que zerou tudo.",
+   "sha256": "5c533ef7753c13f6691e3f2b035a981e2a3d60187db25c7d911f44767f331e37"
   },
   {
-   "id": "02",
-   "data": "2026-11-19",
-   "slot": "feed12",
-   "tipo": "carrossel",
-   "status": "aprovado",
-   "imagens": [
-    "https://criptopure.kairolopes.com.br/coingecko-mcp-dados-reais/01.jpg",
-    "https://criptopure.kairolopes.com.br/coingecko-mcp-dados-reais/02.jpg",
-    "https://criptopure.kairolopes.com.br/coingecko-mcp-dados-reais/03.jpg",
-    "https://criptopure.kairolopes.com.br/coingecko-mcp-dados-reais/04.jpg",
-    "https://criptopure.kairolopes.com.br/coingecko-mcp-dados-reais/05.jpg",
-    "https://criptopure.kairolopes.com.br/coingecko-mcp-dados-reais/06.jpg",
-    "https://criptopure.kairolopes.com.br/coingecko-mcp-dados-reais/07.jpg",
-    "https://criptopure.kairolopes.com.br/coingecko-mcp-dados-reais/08.jpg"
-   ],
-   "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/coingecko-mcp-dados-reais/01.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/coingecko-mcp-dados-reais/02.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/coingecko-mcp-dados-reais/03.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/coingecko-mcp-dados-reais/04.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/coingecko-mcp-dados-reais/05.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/coingecko-mcp-dados-reais/06.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/coingecko-mcp-dados-reais/07.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/coingecko-mcp-dados-reais/08.jpg"
-   ],
-   "legenda": "Sem dado, sua IA chuta o preço. Dá para ela consultar o dado.\nA CoinGecko tem um conector MCP gratuito, sem chave, para o assistente consultar dados de mercado em vez de inventar. Os limites são compartilhados e o dado é agregado: pode diferir da sua corretora.\nPeça a lista de chamadas e confira 3 números na fonte. Fonte: CoinGecko.\nQual conferência você faria primeiro? Conta nos comentários.\n\nConteúdo educacional e opinativo. Não é recomendação de investimento. Cripto envolve risco de perda total.\n\n#ia #cripto #mcp #inteligenciaartificial #dadosdemercado",
-   "sha256": "98141c872380ff09eed1868f63e860f9daa67d5e3450560921380d0ce2be5af5"
-  },
-  {
-   "id": "10",
-   "data": "2026-11-20",
-   "slot": "feed12",
-   "tipo": "carrossel",
-   "status": "aprovado",
-   "imagens": [
-    "https://criptopure.kairolopes.com.br/sentimento-contexto/01.jpg",
-    "https://criptopure.kairolopes.com.br/sentimento-contexto/02.jpg",
-    "https://criptopure.kairolopes.com.br/sentimento-contexto/03.jpg",
-    "https://criptopure.kairolopes.com.br/sentimento-contexto/04.jpg",
-    "https://criptopure.kairolopes.com.br/sentimento-contexto/05.jpg",
-    "https://criptopure.kairolopes.com.br/sentimento-contexto/06.jpg",
-    "https://criptopure.kairolopes.com.br/sentimento-contexto/07.jpg",
-    "https://criptopure.kairolopes.com.br/sentimento-contexto/08.jpg"
-   ],
-   "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/sentimento-contexto/01.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/sentimento-contexto/02.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/sentimento-contexto/03.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/sentimento-contexto/04.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/sentimento-contexto/05.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/sentimento-contexto/06.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/sentimento-contexto/07.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/sentimento-contexto/08.jpg"
-   ],
-   "legenda": "Sentimento nas redes mede a conversa, não o futuro. Usar o número como gatilho confunde barulho com informação.\nSantiment e LunarCrush mostram volume e tom do que se fala em redes e fóruns. Nas páginas que li (11/11/2026) não achei métrica de acerto dos modelos, e a página de volume social da Santiment não menciona filtro de bots ou spam. O histórico pode ser recalculado.\nUse como contexto: escolha uma métrica, escreva a hipótese antes, cruze com preço e volume e anote os casos contrários. A IA pode resumir textos que você colou e listar contra-argumentos. Você confere a conta.\nQue métrica você olha antes de decidir? Conta nos comentários.\n\nConteúdo educacional e opinativo. Não é recomendação de investimento. Cripto envolve risco de perda total.\n\n#ia #cripto #sentimento #analisededados #inteligenciaartificial",
-   "sha256": "32c9e9b22dfc58c64032e976bb7b6baa385f8b1246457958e8917fb67ff1fafe"
-  },
-  {
-   "id": "14",
-   "data": "2026-11-22",
-   "slot": "feed12",
-   "tipo": "carrossel",
-   "status": "aprovado",
-   "imagens": [
-    "https://criptopure.kairolopes.com.br/codigo-gerado/01.jpg",
-    "https://criptopure.kairolopes.com.br/codigo-gerado/02.jpg",
-    "https://criptopure.kairolopes.com.br/codigo-gerado/03.jpg",
-    "https://criptopure.kairolopes.com.br/codigo-gerado/04.jpg",
-    "https://criptopure.kairolopes.com.br/codigo-gerado/05.jpg",
-    "https://criptopure.kairolopes.com.br/codigo-gerado/06.jpg",
-    "https://criptopure.kairolopes.com.br/codigo-gerado/07.jpg",
-    "https://criptopure.kairolopes.com.br/codigo-gerado/08.jpg"
-   ],
-   "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/codigo-gerado/01.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/codigo-gerado/02.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/codigo-gerado/03.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/codigo-gerado/04.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/codigo-gerado/05.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/codigo-gerado/06.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/codigo-gerado/07.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/codigo-gerado/08.jpg"
-   ],
-   "legenda": "Compilou não é o mesmo que estar certo. Pedi a uma IA um script de estratégia e li o que faltava nele.\nTeste de bastidor, com limites: 1 tentativa, um modelo (Claude Sonnet 5.5), 11/11/2026, exemplo fictício de cruzamento de médias, não é estratégia para copiar. Não rodei o script no TradingView: foi revisão de texto, feita pelo mesmo modelo que escreveu o código. Não há resultado de desempenho.\nO que faltava: custos (o script não informa comissão nem slippage; confira o que a plataforma assume e configure custos realistas), limite de tamanho (100% do capital por entrada), stop e perda máxima, período separado para teste. Não achei bug de lógica.\nDepois da leitura: procure o que olha o futuro (lookahead sem offset, calc_on_every_tick, gráficos Heikin Ashi e Renko) e simule. No Freqtrade, --dry-run remove as chaves da corretora e simula as operações; lookahead-analysis ajuda, mas pode deixar passar viés (docs, 11/11/2026).\nNunca rode código gerado por IA com chave real. Chave só sem permissão de saque e com IP restrito.\nQue item dessa revisão você esqueceria? Conta nos comentários.\n\nConteúdo educacional e opinativo. Não é recomendação de investimento. Cripto envolve risco de perda total.\n\n#ia #cripto #pinescript #backtest #inteligenciaartificial",
-   "sha256": "65328b9678c6df87e3a83b43967586600a03b48756cef390246b76cee4491d3a"
-  },
-  {
-   "id": "03",
-   "data": "2026-11-23",
-   "slot": "feed12",
-   "tipo": "carrossel",
-   "status": "aprovado",
-   "imagens": [
-    "https://criptopure.kairolopes.com.br/chave-de-api-sem-saque/01.jpg",
-    "https://criptopure.kairolopes.com.br/chave-de-api-sem-saque/02.jpg",
-    "https://criptopure.kairolopes.com.br/chave-de-api-sem-saque/03.jpg",
-    "https://criptopure.kairolopes.com.br/chave-de-api-sem-saque/04.jpg",
-    "https://criptopure.kairolopes.com.br/chave-de-api-sem-saque/05.jpg",
-    "https://criptopure.kairolopes.com.br/chave-de-api-sem-saque/06.jpg",
-    "https://criptopure.kairolopes.com.br/chave-de-api-sem-saque/07.jpg",
-    "https://criptopure.kairolopes.com.br/chave-de-api-sem-saque/08.jpg"
-   ],
-   "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chave-de-api-sem-saque/01.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chave-de-api-sem-saque/02.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chave-de-api-sem-saque/03.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chave-de-api-sem-saque/04.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chave-de-api-sem-saque/05.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chave-de-api-sem-saque/06.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chave-de-api-sem-saque/07.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/chave-de-api-sem-saque/08.jpg"
-   ],
-   "legenda": "Antes de ligar um bot à corretora, desligue o saque da chave.\nEm corretoras com documentação oficial consultada, saque é uma permissão separada e pode ficar desligada. Comece pela leitura, restrinja por IP quando der e deixe só um valor pequeno na conta do bot.\nIsso reduz o risco; não o elimina. Nunca cole chave, segredo, seed ou senha em chat de IA.\nQual dúvida você tem sobre permissões de chave? Conta nos comentários, sem mostrar chave nem segredo.\n\nConteúdo educacional e opinativo. Não é recomendação de investimento. Cripto envolve risco de perda total.\n\n#cripto #seguranca #apicripto #inteligenciaartificial #bots\n\n(Nota: nenhum nome de corretora nos slides nem na legenda, conforme o verificador. Binance e Kraken aparecem só nas notas abaixo, como fonte. Se o dono quiser citar nomes, só como exemplo de documentação, sem link de afiliado.)",
-   "sha256": "e695fcafc17aae2cc00b6202eae2d738c95c23996d10437dc8139921c17cb441"
-  },
-  {
-   "id": "09",
-   "data": "2026-11-19",
-   "slot": "feed19",
-   "tipo": "imagem",
-   "status": "aprovado",
-   "imagens": [
-    "https://criptopure.kairolopes.com.br/alerta-regra/01.jpg"
-   ],
-   "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/alerta-regra/01.jpg"
-   ],
-   "legenda": "Alerta não é bola de cristal: ele só avisa que uma condição que VOCÊ escreveu aconteceu.\nAntes de criar o alerta, escreva a regra: [condição], o que você faz se disparar, a perda máxima e o que faz se não disparar. Os números são seus; aqui não há nível recomendado.\nA IA pode ajudar a redigir a condição em frase clara e a listar situações em que ela dispararia à toa. Ela não conhece a sua corretora, as suas taxas nem a sua perda máxima, e pode tender a concordar com o que você escreve. Peça cenários em que a regra falha e refaça um deles à mão.\nDetalhes que a ajuda oficial do TradingView confirma (lida em 11/11/2026): o alerta pode ser de preço ou de indicador; você escolhe a frequência (só uma vez, uma por barra, ao fechar a barra ou uma por minuto); o alerta comum tem validade máxima de 2 meses; e o número de alertas ativos depende do plano. Se o alerta expira, você acha que está coberto e não está.\nEm opinião: alerta demais costuma virar ruído, e ruído vira alerta ignorado.\nQual regra você escreveria antes do alerta? Conta nos comentários, sem passar nível de preço.\n\nConteúdo educacional e opinativo. Não é recomendação de investimento. Cripto envolve risco de perda total.\n\n#alerta #tradingview #gestaoderisco #inteligenciaartificial #cripto",
-   "sha256": "c15e5f9b30a912ddf12de17d47bd183acb4deda891f54224dbb5b72cc57d48dd"
-  },
-  {
-   "id": "11",
-   "data": "2026-11-20",
-   "slot": "feed19",
-   "tipo": "imagem",
-   "status": "aprovado",
-   "imagens": [
-    "https://criptopure.kairolopes.com.br/checklist-onchain/01.jpg"
-   ],
-   "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/checklist-onchain/01.jpg"
-   ],
-   "legenda": "Dado on-chain parece fato. O dashboard é uma consulta feita por alguém, com filtros e definições que essa pessoa escolheu.\nEste post não diz que nenhum dashboard está errado. Diz como checar antes de usar.\n1. Quem fez e quando rodou. Na Dune, o dashboard não se atualiza sozinho: atualiza pelo botão Run ou por agendamento (doc da Dune, 11/11/2026).\n2. Abra a query, se o autor a deixou aberta: tabela, filtro, contrato. A Dune tem histórico de versões e uma visão de dependências da query. Menus mudam.\n3. Veja o que a métrica conta e o que deixa de fora. Exemplo: a DefiLlama define TVL como o valor de tokens bloqueados nos contratos do protocolo e explica o que exclui (docs.llama.fi, 11/11/2026). Outra fonte pode definir de outro jeito.\n4. Compare com uma segunda fonte, no mesmo intervalo. A API da DefiLlama é gratuita e sem chave, segundo a doc. Se os números diferem, compare primeiro as definições.\n5. Anote data, hora, intervalo e o link da query.\nUma IA pode explicar em português um SQL público, linha por linha. Você confere abrindo a tabela e o filtro. Nunca cole chave, seed ou senha no chat.\nQual dessas checagens você já faz? Conta nos comentários.\n\nConteúdo educacional e opinativo. Não é recomendação de investimento. Cripto envolve risco de perda total.\n\n#ia #cripto #onchain #dados #analisededados",
-   "sha256": "99ef6459f0c47f81f901f1660f0001f44dbe3e6c21d620b0260ac8f717993f0c"
-  },
-  {
-   "id": "13",
-   "data": "2026-11-21",
-   "slot": "feed19",
-   "tipo": "imagem",
-   "status": "aprovado",
-   "imagens": [
-    "https://criptopure.kairolopes.com.br/prompt-documento/01.jpg"
-   ],
-   "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/prompt-documento/01.jpg"
-   ],
-   "legenda": "Force a IA a dizer: não está no documento.\nAo pedir um resumo de relatório ou manual que você anexou, exija o trecho exato entre aspas e a lista do que o documento não responde. Quando ela precisa mostrar o trecho, fica mais fácil ver onde inventou.\nA checagem é sua: Ctrl+F do trecho no arquivo. Não achou? Pode ser paráfrase, invenção ou só uma quebra de linha, então teste com 4 ou 5 palavras do meio. Confirme também a lista do que \"não está\": a IA pode dizer que não está quando está.\nSe o PDF for escaneado (você não consegue selecionar o texto), a leitura pode falhar. Documento muito longo também: divida em partes. A documentação da Anthropic diz que pedir citações literais e permitir \"não sei\" reduz alucinação, mas não elimina (lida em 11/11/2026). Não testei este prompt em cada assistente.\nUse documento neutro e nunca anexe seed, chave ou senha.\nQue documento você já resumiu com IA sem conferir uma frase? Conta nos comentários.\n\nConteúdo educacional e opinativo. Não é recomendação de investimento. Cripto envolve risco de perda total.\n\n#ia #cripto #inteligenciaartificial #prompt #checagem",
-   "sha256": "b27a30a30c0743f997d202a838c3f69515b22a68865f76e61b20db2f68f7a74c"
-  },
-  {
-   "id": "15",
-   "data": "2026-11-22",
-   "slot": "feed19",
-   "tipo": "imagem",
-   "status": "aprovado",
-   "imagens": [
-    "https://criptopure.kairolopes.com.br/termo-dry-run/01.jpg"
-   ],
-   "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/termo-dry-run/01.jpg"
-   ],
-   "legenda": "Backtest, dry-run e ao vivo não são a mesma coisa, e um não substitui o outro.\nBacktest usa o passado. Dry-run usa o presente com dinheiro simulado: no Freqtrade, por exemplo, a flag --dry-run simula as ordens e não as envia à corretora, segundo a documentação oficial (lida em 11/11/2026). Ao vivo tem custo, atraso e emoção reais. A própria doc diz que o backtest nunca substitui o dry-run.\nMas dry-run também é simulação: a doc descreve como ele preenche as ordens, e o mercado real não obedece a essas regras. Passar nas três fases não garante resultado.\nO que fazer: antes de começar, escreva a perda máxima que você aceita e o tempo mínimo do dry-run. O número é seu; aqui não há prazo recomendado. Se um dia você conectar uma corretora, use chave sem permissão de saque e com restrição de IP, e nunca cole chave, seed ou senha num chat de IA.\nQual dessas três fases você costuma pular? Conta nos comentários.\n\nConteúdo educacional e opinativo. Não é recomendação de investimento. Cripto envolve risco de perda total.\n\n#backtest #dryrun #freqtrade #gestaoderisco #inteligenciaartificial",
-   "sha256": "424031dccde971ef4a616f06bf678c80abc71897fd0213a353d52a532ea1f6b1"
-  },
-  {
-   "id": "S06",
-   "data": "2026-11-17",
+   "id": "SV03",
+   "data": "2026-12-09",
    "slot": "story1930",
    "tipo": "story",
    "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/s06-golpe-robo-pergunta/01.jpg"
+    "https://criptopure.kairolopes.com.br/p2/V03/story_V03_enquete.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/s06-golpe-robo-pergunta/01.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V03/story_V03_enquete.jpg"
    ],
    "legenda": "",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "id": "S07",
-   "data": "2026-11-18",
+   "id": "F07",
+   "data": "2026-12-10",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F07/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F07/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F07/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F07/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F07/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F07/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F07/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F07/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F07/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F07/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F07/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F07/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F07/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F07/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F07/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F07/slide08.jpg"
+   ],
+   "legenda": "Quiz rápido de console: três fotos e uma resposta por slide. Quantas você acertou?\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Dreamcast | https://en.wikipedia.org/wiki/Master_System | https://en.wikipedia.org/wiki/Atari_7800\nFotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nDe 0 a 3, qual foi o seu placar? Salve e desafie um amigo.",
+   "sha256": "79f5335fcd1034e711505ba1d8fd83563238c308bbc66973a92c66ec7bda4b0f"
+  },
+  {
+   "id": "SV10",
+   "data": "2026-12-10",
    "slot": "story1930",
    "tipo": "story",
    "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/s07-backtest-pergunta/01.jpg"
+    "https://criptopure.kairolopes.com.br/p2/V10/story_V10_enquete.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/s07-backtest-pergunta/01.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V10/story_V10_enquete.jpg"
    ],
    "legenda": "",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "id": "S09",
-   "data": "2026-11-19",
+   "id": "F03",
+   "data": "2026-12-11",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F03/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F03/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F03/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F03/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F03/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F03/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F03/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F03/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F03/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F03/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F03/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F03/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F03/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F03/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F03/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F03/slide08.jpg"
+   ],
+   "legenda": "Quatro controles que marcaram época, lado a lado. Quantos você teve na mão?\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/Sega_Genesis | https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/PlayStation_controller\nA contagem de botões de ação no slide 6 é nossa, a partir dessas fontes. A foto do PlayStation mostra o DualShock (1997).\nFotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nQual controle era o seu preferido? Salve e compartilhe com o amigo que brigava pelo melhor.",
+   "sha256": "f5465f0c805be3e4c84d76533a8a2128a413529a92e397792ca24cb4c1216824"
+  },
+  {
+   "id": "SV07",
+   "data": "2026-12-11",
    "slot": "story1930",
    "tipo": "story",
    "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/s09-alerta-pergunta/01.jpg"
+    "https://criptopure.kairolopes.com.br/p2/V07/story_V07_enquete.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/s09-alerta-pergunta/01.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V07/story_V07_enquete.jpg"
    ],
    "legenda": "",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "id": "S11",
-   "data": "2026-11-20",
+   "id": "F08",
+   "data": "2026-12-12",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F08/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F08/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F08/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F08/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F08/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F08/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F08/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F08/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F08/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F08/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F08/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F08/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F08/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F08/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F08/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F08/slide08.jpg"
+   ],
+   "legenda": "Preços de lançamento de cinco consoles nos EUA, lado a lado. Todos em dólar, sem correção de inflação.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Magnavox_Odyssey | https://en.wikipedia.org/wiki/Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/PlayStation_(console) | https://en.wikipedia.org/wiki/Sega_Saturn | https://en.wikipedia.org/wiki/Atari_2600\nFotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nQual desses sua família comprou? Salve para comparar com os preços de hoje e compartilhe com quem lembra do parcelamento.",
+   "sha256": "a7a3b10e4e593fa1bffb20503da348c29a006aafab3ece71c608da90f45e00e2"
+  },
+  {
+   "id": "SV05",
+   "data": "2026-12-12",
    "slot": "story1930",
    "tipo": "story",
    "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/s11-onchain-pergunta/01.jpg"
+    "https://criptopure.kairolopes.com.br/p2/V05/story_V05_enquete.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/s11-onchain-pergunta/01.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V05/story_V05_enquete.jpg"
    ],
    "legenda": "",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "id": "S13",
-   "data": "2026-11-21",
+   "id": "F01",
+   "data": "2026-12-13",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F01/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F01/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F01/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F01/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F01/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F01/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F01/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F01/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F01/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F01/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F01/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F01/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F01/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F01/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F01/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F01/slide08.jpg"
+   ],
+   "legenda": "Remake, remaster, port, reboot e emulador: cinco palavras que a gente mistura há anos. Agora está tudo em um lugar só, em linguagem de gente.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Video_game_remake | https://en.wikipedia.org/wiki/Reboot_(fiction) | https://en.wikipedia.org/wiki/Video_game_console_emulator\nNão é parecer jurídico sobre emulação. Aqui, só com jogo que você comprou.\n\nQual desses termos você confundia? Salve para consultar na próxima briga e compartilhe com quem diz que tudo é remake.",
+   "sha256": "a5da1359b92f2f4dabb6cd4578c1f92bb4069521beb637ba935d42b3d324dc17"
+  },
+  {
+   "id": "SV09",
+   "data": "2026-12-13",
    "slot": "story1930",
    "tipo": "story",
    "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/s13-prompt-documento-pergunta/01.jpg"
+    "https://criptopure.kairolopes.com.br/p2/V09/story_V09_enquete.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/s13-prompt-documento-pergunta/01.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V09/story_V09_enquete.jpg"
    ],
    "legenda": "",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "id": "S15",
-   "data": "2026-11-22",
+   "id": "F10",
+   "data": "2026-12-14",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F10/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F10/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F10/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F10/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F10/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F10/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F10/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F10/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F10/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F10/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F10/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F10/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F10/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F10/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F10/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F10/slide08.jpg"
+   ],
+   "legenda": "Os números que enfeitaram a caixa dos consoles contavam só uma parte da história. Aqui está o que cada um queria dizer, e o que era propaganda.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Word_(computer_architecture) | https://en.wikipedia.org/wiki/Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/Master_System | https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/Sega_Genesis | https://en.wikipedia.org/wiki/PlayStation_(console) | https://en.wikipedia.org/wiki/Dreamcast | https://en.wikipedia.org/wiki/Nintendo_64\nA explicação do slide 2 é simplificação nossa. Fotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nVocê era time 8, 16, 32 ou 64 bits? Salve e compartilhe com o amigo que brigava por número.",
+   "sha256": "aa7a34f96c3113919c86bba4ad2bc9c0c76e02db31dd485c64f0cd461eae4b58"
+  },
+  {
+   "id": "SV04",
+   "data": "2026-12-14",
    "slot": "story1930",
    "tipo": "story",
    "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/s15-dry-run-pergunta/01.jpg"
+    "https://criptopure.kairolopes.com.br/p2/V04/story_V04_enquete.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/s15-dry-run-pergunta/01.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V04/story_V04_enquete.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F02",
+   "data": "2026-12-15",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F02/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F02/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F02/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F02/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F02/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F02/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F02/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F02/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F02/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F02/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F02/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F02/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F02/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F02/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F02/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F02/slide08.jpg"
+   ],
+   "legenda": "Do Odyssey ao PlayStation em cinco paradas. Quantos você jogou? Eu aposto que a resposta muda conforme a idade.\n\nDatas, preços (de lançamento, em dólar, sem correção de inflação) e vendas: segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026). Atari 2600 tem preço divergente na própria fonte.\nhttps://en.wikipedia.org/wiki/Magnavox_Odyssey | https://en.wikipedia.org/wiki/Atari_2600 | https://en.wikipedia.org/wiki/Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/PlayStation_(console)\nFotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nDe zero a cinco, qual a sua nota? Salve e marque quem jogou mais que você.",
+   "sha256": "bcef6fdeba82177fb87b881d9b46a69b3b34a565a5523ac7a083e147ad50553d"
+  },
+  {
+   "id": "SV02",
+   "data": "2026-12-15",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V02/story_V02_pergunta.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V02/story_V02_pergunta.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F04",
+   "data": "2026-12-16",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F04/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F04/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F04/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F04/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F04/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F04/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F04/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F04/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F04/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F04/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F04/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F04/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F04/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F04/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F04/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F04/slide08.jpg"
+   ],
+   "legenda": "Seis marcos do fliperama ao console, em uma linha só. Em qual deles você entrou na história?\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Computer_Space | https://en.wikipedia.org/wiki/Pong | https://en.wikipedia.org/wiki/Space_Invaders | https://en.wikipedia.org/wiki/Pac-Man | https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game) | https://en.wikipedia.org/wiki/Super_Mario_Bros.\nFoto do Pong: Irene De Franco, Wikimedia Commons, domínio público.\n\nQual desses marcos mudou a sua infância? Salve a linha do tempo e compartilhe com quem ainda lembra do fliperama.",
+   "sha256": "562e04963adeb8e337830e3312e5b4bfa256b8d9c2cd3e353f8fc3c83470ad26"
+  },
+  {
+   "id": "SV06",
+   "data": "2026-12-16",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V06/story_V06_pergunta.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V06/story_V06_pergunta.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F09",
+   "data": "2026-12-17",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F09/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide08.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide09.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide08.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide09.jpg"
+   ],
+   "legenda": "Um mapa de datas: o mesmo console, chegando em momentos bem diferentes ao Japão, aos EUA, à Europa e ao Brasil. Em muitos casos, a espera era de anos.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/Master_System | https://en.wikipedia.org/wiki/Sega_Genesis | https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/PlayStation_(console) | https://en.wikipedia.org/wiki/Dreamcast\nOs meses de espera são conta nossa. No Brasil, o NES oficial aparece como março de 1993 na tabela da Wikipédia (o texto cita parceria com a Playtronic no fim de 1993); antes, o mercado já tinha clones sem licença. Datas por região variam entre fontes. Fotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nQual console você esperou mais para ter? Salve e compartilhe com quem lembra da fila.",
+   "sha256": "e0a6ca0b6854762e9eb6d1b71c88907335d91f036d17c8d8c8162742d3d1f449"
+  },
+  {
+   "id": "SV08",
+   "data": "2026-12-17",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V08/story_V08_enquete.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V08/story_V08_enquete.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F06",
+   "data": "2026-12-18",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F06/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide08.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide09.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide08.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide09.jpg"
+   ],
+   "legenda": "Sete curiosidades sobre o jogo que apresentou o Mario ao mundo. E uma lição extra: a lenda do aluguel vem do livro Game Over (David Sheff, 1993) e é contestada por Don James, ex-gerente da Nintendo of America (2012). Tratamos como lenda, não como fato.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game) | https://en.wikipedia.org/wiki/Mario_Segale\nPost sem imagens do jogo, só texto.\n\nQual curiosidade foi novidade para você? Salve e compartilhe com o fã de Mario da sua vida.",
+   "sha256": "d1f45379b4368071a3eb8798d050d7d2e5dfc462dc5be60774a61b158331a322"
+  },
+  {
+   "id": "SV01",
+   "data": "2026-12-18",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V01/story_V01_enquete.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V01/story_V01_enquete.jpg"
    ],
    "legenda": "",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
