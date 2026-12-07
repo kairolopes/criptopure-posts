@@ -357,7 +357,7 @@
   },
   {
    "id": "F09",
-   "data": "2026-12-17",
+   "data": "2026-12-08",
    "slot": "feed12",
    "tipo": "carrossel",
    "status": "aprovado",
@@ -388,7 +388,7 @@
   },
   {
    "id": "SV08",
-   "data": "2026-12-17",
+   "data": "2026-12-08",
    "slot": "story1930",
    "tipo": "story",
    "status": "aprovado",
@@ -403,10 +403,10 @@
   },
   {
    "id": "F06",
-   "data": "2026-12-18",
+   "data": "2026-12-07",
    "slot": "feed12",
    "tipo": "carrossel",
-   "status": "aprovado",
+   "status": "publicado",
    "imagens": [
     "https://criptopure.kairolopes.com.br/p2/F06/slide01.jpg",
     "https://criptopure.kairolopes.com.br/p2/F06/slide02.jpg",
@@ -434,10 +434,10 @@
   },
   {
    "id": "SV01",
-   "data": "2026-12-18",
+   "data": "2026-12-07",
    "slot": "story1930",
    "tipo": "story",
-   "status": "aprovado",
+   "status": "publicado",
    "imagens": [
     "https://criptopure.kairolopes.com.br/p2/V01/story_V01_enquete.jpg"
    ],
