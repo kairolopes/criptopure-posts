@@ -4,6 +4,128 @@
  "fuso": "America/Sao_Paulo",
  "itens": [
   {
+   "id": "F06",
+   "data": "2026-12-07",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "publicado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F06/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide08.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F06/slide09.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide08.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide09.jpg"
+   ],
+   "legenda": "Sete curiosidades sobre o jogo que apresentou o Mario ao mundo. E uma lição extra: a lenda do aluguel vem do livro Game Over (David Sheff, 1993) e é contestada por Don James, ex-gerente da Nintendo of America (2012). Tratamos como lenda, não como fato.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game) | https://en.wikipedia.org/wiki/Mario_Segale\nPost sem imagens do jogo, só texto.\n\nQual curiosidade foi novidade para você? Salve e compartilhe com o fã de Mario da sua vida.",
+   "sha256": "d1f45379b4368071a3eb8798d050d7d2e5dfc462dc5be60774a61b158331a322"
+  },
+  {
+   "id": "SV01",
+   "data": "2026-12-07",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "publicado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V01/story_V01_enquete.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V01/story_V01_enquete.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F09",
+   "data": "2026-12-08",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F09/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide08.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F09/slide09.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide08.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide09.jpg"
+   ],
+   "legenda": "Um mapa de datas: o mesmo console, chegando em momentos bem diferentes ao Japão, aos EUA, à Europa e ao Brasil. Em muitos casos, a espera era de anos.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/Master_System | https://en.wikipedia.org/wiki/Sega_Genesis | https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/PlayStation_(console) | https://en.wikipedia.org/wiki/Dreamcast\nOs meses de espera são conta nossa. No Brasil, o NES oficial aparece como março de 1993 na tabela da Wikipédia (o texto cita parceria com a Playtronic no fim de 1993); antes, o mercado já tinha clones sem licença. Datas por região variam entre fontes. Fotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nQual console você esperou mais para ter? Salve e compartilhe com quem lembra da fila.",
+   "sha256": "e0a6ca0b6854762e9eb6d1b71c88907335d91f036d17c8d8c8162742d3d1f449"
+  },
+  {
+   "id": "X01",
+   "data": "2026-12-08",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-08_2_X01.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-08_2_X01.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X02",
+   "data": "2026-12-08",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-08_3_X02.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-08_3_X02.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "SV08",
+   "data": "2026-12-08",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V08/story_V08_enquete.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V08/story_V08_enquete.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "id": "F05",
    "data": "2026-12-09",
    "slot": "feed12",
@@ -31,6 +153,36 @@
    ],
    "legenda": "Dez clássicos, um placar. Quantos você zerou de verdade? Vale contar só os que terminou, sem trapaça.\n\nAnos de lançamento segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Pac-Man | https://en.wikipedia.org/wiki/Super_Mario_Bros. | https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game) | https://en.wikipedia.org/wiki/Metroid_(video_game) | https://en.wikipedia.org/wiki/Mega_Man_(video_game) | https://en.wikipedia.org/wiki/Contra_(video_game) | https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game) | https://en.wikipedia.org/wiki/Street_Fighter_II | https://en.wikipedia.org/wiki/Donkey_Kong_Country | https://en.wikipedia.org/wiki/Final_Fantasy_VII\nPost sem imagens de terceiros: só texto.\n\nQuantos você marcou? Salve para refazer o teste daqui a um ano e compartilhe com quem diz que zerou tudo.",
    "sha256": "5c533ef7753c13f6691e3f2b035a981e2a3d60187db25c7d911f44767f331e37"
+  },
+  {
+   "id": "X03",
+   "data": "2026-12-09",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-09_2_X03.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-09_2_X03.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X04",
+   "data": "2026-12-09",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-09_3_X04.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-09_3_X04.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
    "id": "SV03",
@@ -77,6 +229,36 @@
    "sha256": "79f5335fcd1034e711505ba1d8fd83563238c308bbc66973a92c66ec7bda4b0f"
   },
   {
+   "id": "X05",
+   "data": "2026-12-10",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-10_2_X05.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-10_2_X05.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X06",
+   "data": "2026-12-10",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-10_3_X06.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-10_3_X06.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "id": "SV10",
    "data": "2026-12-10",
    "slot": "story1930",
@@ -119,6 +301,36 @@
    ],
    "legenda": "Quatro controles que marcaram época, lado a lado. Quantos você teve na mão?\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/Sega_Genesis | https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/PlayStation_controller\nA contagem de botões de ação no slide 6 é nossa, a partir dessas fontes. A foto do PlayStation mostra o DualShock (1997).\nFotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nQual controle era o seu preferido? Salve e compartilhe com o amigo que brigava pelo melhor.",
    "sha256": "f5465f0c805be3e4c84d76533a8a2128a413529a92e397792ca24cb4c1216824"
+  },
+  {
+   "id": "X07",
+   "data": "2026-12-11",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-11_2_X07.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-11_2_X07.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X08",
+   "data": "2026-12-11",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-11_3_X08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-11_3_X08.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
    "id": "SV07",
@@ -165,6 +377,36 @@
    "sha256": "a7a3b10e4e593fa1bffb20503da348c29a006aafab3ece71c608da90f45e00e2"
   },
   {
+   "id": "X09",
+   "data": "2026-12-12",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-12_2_X09.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-12_2_X09.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X10",
+   "data": "2026-12-12",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-12_3_X10.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-12_3_X10.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "id": "SV05",
    "data": "2026-12-12",
    "slot": "story1930",
@@ -207,6 +449,36 @@
    ],
    "legenda": "Remake, remaster, port, reboot e emulador: cinco palavras que a gente mistura há anos. Agora está tudo em um lugar só, em linguagem de gente.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Video_game_remake | https://en.wikipedia.org/wiki/Reboot_(fiction) | https://en.wikipedia.org/wiki/Video_game_console_emulator\nNão é parecer jurídico sobre emulação. Aqui, só com jogo que você comprou.\n\nQual desses termos você confundia? Salve para consultar na próxima briga e compartilhe com quem diz que tudo é remake.",
    "sha256": "a5da1359b92f2f4dabb6cd4578c1f92bb4069521beb637ba935d42b3d324dc17"
+  },
+  {
+   "id": "X11",
+   "data": "2026-12-13",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-13_2_X11.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-13_2_X11.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X12",
+   "data": "2026-12-13",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-13_3_X12.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-13_3_X12.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
    "id": "SV09",
@@ -253,6 +525,36 @@
    "sha256": "aa7a34f96c3113919c86bba4ad2bc9c0c76e02db31dd485c64f0cd461eae4b58"
   },
   {
+   "id": "X13",
+   "data": "2026-12-14",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-14_2_X13.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-14_2_X13.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X14",
+   "data": "2026-12-14",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-14_3_X14.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-14_3_X14.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "id": "SV04",
    "data": "2026-12-14",
    "slot": "story1930",
@@ -295,6 +597,36 @@
    ],
    "legenda": "Do Odyssey ao PlayStation em cinco paradas. Quantos você jogou? Eu aposto que a resposta muda conforme a idade.\n\nDatas, preços (de lançamento, em dólar, sem correção de inflação) e vendas: segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026). Atari 2600 tem preço divergente na própria fonte.\nhttps://en.wikipedia.org/wiki/Magnavox_Odyssey | https://en.wikipedia.org/wiki/Atari_2600 | https://en.wikipedia.org/wiki/Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/PlayStation_(console)\nFotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nDe zero a cinco, qual a sua nota? Salve e marque quem jogou mais que você.",
    "sha256": "bcef6fdeba82177fb87b881d9b46a69b3b34a565a5523ac7a083e147ad50553d"
+  },
+  {
+   "id": "X15",
+   "data": "2026-12-15",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-15_2_X15.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-15_2_X15.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X16",
+   "data": "2026-12-15",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-15_3_X16.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-15_3_X16.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
    "id": "SV02",
@@ -341,6 +673,36 @@
    "sha256": "562e04963adeb8e337830e3312e5b4bfa256b8d9c2cd3e353f8fc3c83470ad26"
   },
   {
+   "id": "X17",
+   "data": "2026-12-16",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-16_2_X17.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-16_2_X17.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X18",
+   "data": "2026-12-16",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-16_3_X18.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-16_3_X18.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "id": "SV06",
    "data": "2026-12-16",
    "slot": "story1930",
@@ -356,93 +718,751 @@
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "id": "F09",
-   "data": "2026-12-08",
+   "id": "F11",
+   "data": "2026-12-17",
    "slot": "feed12",
    "tipo": "carrossel",
    "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/p2/F09/slide01.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F09/slide02.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F09/slide03.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F09/slide04.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F09/slide05.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F09/slide06.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F09/slide07.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F09/slide08.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F09/slide09.jpg"
+    "https://criptopure.kairolopes.com.br/p2/F11/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F11/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F11/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F11/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F11/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F11/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F11/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F11/slide08.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide01.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide02.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide03.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide04.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide05.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide06.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide07.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide08.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F09/slide09.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F11/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F11/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F11/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F11/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F11/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F11/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F11/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F11/slide08.jpg"
    ],
-   "legenda": "Um mapa de datas: o mesmo console, chegando em momentos bem diferentes ao Japão, aos EUA, à Europa e ao Brasil. Em muitos casos, a espera era de anos.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/Master_System | https://en.wikipedia.org/wiki/Sega_Genesis | https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System | https://en.wikipedia.org/wiki/PlayStation_(console) | https://en.wikipedia.org/wiki/Dreamcast\nOs meses de espera são conta nossa. No Brasil, o NES oficial aparece como março de 1993 na tabela da Wikipédia (o texto cita parceria com a Playtronic no fim de 1993); antes, o mercado já tinha clones sem licença. Datas por região variam entre fontes. Fotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nQual console você esperou mais para ter? Salve e compartilhe com quem lembra da fila.",
-   "sha256": "e0a6ca0b6854762e9eb6d1b71c88907335d91f036d17c8d8c8162742d3d1f449"
+   "legenda": "Cinco palavras que todo gamer repete, explicadas sem enrolação.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 07/12/2026): https://en.wikipedia.org/wiki/Sprite_(computer_graphics) | https://en.wikipedia.org/wiki/Tile-based_video_game | https://en.wikipedia.org/wiki/Parallax_scrolling | https://en.wikipedia.org/wiki/Hitbox | https://en.wikipedia.org/wiki/Frame_rate\nOs exemplos e as piadas são nossos; as definições estão simplificadas.\n\nQual dessas você usava no chute? Salve para consultar.",
+   "sha256": "f0c7651dbda7ecc8002deec69e33f80f838a3f9406657764f9fefe4664303e21"
   },
   {
-   "id": "SV08",
-   "data": "2026-12-08",
-   "slot": "story1930",
+   "id": "X19",
+   "data": "2026-12-17",
+   "slot": "story10",
    "tipo": "story",
    "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/p2/V08/story_V08_enquete.jpg"
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-17_2_X19.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V08/story_V08_enquete.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-17_2_X19.jpg"
    ],
    "legenda": "",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "id": "F06",
-   "data": "2026-12-07",
-   "slot": "feed12",
-   "tipo": "carrossel",
-   "status": "publicado",
+   "id": "X20",
+   "data": "2026-12-17",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/p2/F06/slide01.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F06/slide02.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F06/slide03.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F06/slide04.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F06/slide05.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F06/slide06.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F06/slide07.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F06/slide08.jpg",
-    "https://criptopure.kairolopes.com.br/p2/F06/slide09.jpg"
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-17_3_X20.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide01.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide02.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide03.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide04.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide05.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide06.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide07.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide08.jpg",
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F06/slide09.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-17_3_X20.jpg"
    ],
-   "legenda": "Sete curiosidades sobre o jogo que apresentou o Mario ao mundo. E uma lição extra: a lenda do aluguel vem do livro Game Over (David Sheff, 1993) e é contestada por Don James, ex-gerente da Nintendo of America (2012). Tratamos como lenda, não como fato.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 06/12/2026): https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game) | https://en.wikipedia.org/wiki/Mario_Segale\nPost sem imagens do jogo, só texto.\n\nQual curiosidade foi novidade para você? Salve e compartilhe com o fã de Mario da sua vida.",
-   "sha256": "d1f45379b4368071a3eb8798d050d7d2e5dfc462dc5be60774a61b158331a322"
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "id": "SV01",
-   "data": "2026-12-07",
+   "id": "SV11",
+   "data": "2026-12-17",
    "slot": "story1930",
    "tipo": "story",
-   "status": "publicado",
+   "status": "aprovado",
    "imagens": [
-    "https://criptopure.kairolopes.com.br/p2/V01/story_V01_enquete.jpg"
+    "https://criptopure.kairolopes.com.br/p2/V11/story_V11_enquete.jpg"
    ],
    "imagens_alt": [
-    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V01/story_V01_enquete.jpg"
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V11/story_V11_enquete.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F12",
+   "data": "2026-12-18",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F12/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F12/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F12/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F12/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F12/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F12/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F12/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F12/slide08.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F12/slide09.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F12/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F12/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F12/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F12/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F12/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F12/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F12/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F12/slide08.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F12/slide09.jpg"
+   ],
+   "legenda": "Seu jogo favorito talvez coubesse em bem pouco espaço. Veja a escala.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 07/12/2026): https://en.wikipedia.org/wiki/Floppy_disk | https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System_Game_Pak | https://en.wikipedia.org/wiki/Nintendo_64_Game_Pak | https://en.wikipedia.org/wiki/CD-ROM | https://en.wikipedia.org/wiki/GameCube_Game_Disc | https://en.wikipedia.org/wiki/Universal_Media_Disc | https://en.wikipedia.org/wiki/DVD | https://en.wikipedia.org/wiki/Blu-ray\nAs contas de disquetes e a comparação com foto de celular são nossas, aproximadas. Cartuchos costumam ser medidos em megabits: 8 megabits = 1 MB. Foto: Evan-Amos, Wikimedia Commons, domínio público.\n\nQual mídia você mais usou? Salve e compartilhe.",
+   "sha256": "cd57ca5a7f920557c3a75e4294897b9013455290e7534c69e89e2f30ffb2298c"
+  },
+  {
+   "id": "X21",
+   "data": "2026-12-18",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-18_2_X21.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-18_2_X21.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X22",
+   "data": "2026-12-18",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-18_3_X22.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-18_3_X22.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "SV12",
+   "data": "2026-12-18",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V12/story_V12_enquete.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V12/story_V12_enquete.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F13",
+   "data": "2026-12-19",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F13/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F13/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F13/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F13/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F13/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F13/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F13/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F13/slide08.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F13/slide09.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F13/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F13/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F13/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F13/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F13/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F13/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F13/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F13/slide08.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F13/slide09.jpg"
+   ],
+   "legenda": "De Game & Watch a PSP: quantos passaram pela sua mão?\n\nVendas da linha Game Boy, GBA e DS: Nintendo (https://www.nintendo.co.jp/ir/en/finance/hard_soft/). PSP: Sony (https://sonyinteractive.com/en/corporate/data.html). Demais dados segundo a Wikipédia em inglês (fonte secundária, acesso em 07/12/2026): https://en.wikipedia.org/wiki/Game_%26_Watch | https://en.wikipedia.org/wiki/Game_Boy | https://en.wikipedia.org/wiki/Atari_Lynx | https://en.wikipedia.org/wiki/Game_Gear | https://en.wikipedia.org/wiki/Game_Boy_Advance | https://en.wikipedia.org/wiki/Nintendo_DS | https://en.wikipedia.org/wiki/PlayStation_Portable\nVendas do Game Gear variam conforme a fonte. Fotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nComente seu placar e salve para comparar com os amigos.",
+   "sha256": "1431b8501efdd7f4d1c4ea51435c42bd192565936afd002ad0a877066510bb27"
+  },
+  {
+   "id": "X23",
+   "data": "2026-12-19",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-19_2_X23.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-19_2_X23.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X24",
+   "data": "2026-12-19",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-19_3_X24.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-19_3_X24.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "SV13",
+   "data": "2026-12-19",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V13/story_V13_enquete.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V13/story_V13_enquete.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F14",
+   "data": "2026-12-20",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F14/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F14/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F14/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F14/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F14/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F14/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F14/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F14/slide08.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F14/slide09.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F14/slide10.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F14/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F14/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F14/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F14/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F14/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F14/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F14/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F14/slide08.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F14/slide09.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F14/slide10.jpg"
+   ],
+   "legenda": "Você fala esses nomes há décadas. Sabe de onde vieram?\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 07/12/2026): https://en.wikipedia.org/wiki/Sega | https://en.wikipedia.org/wiki/Atari | https://en.wikipedia.org/wiki/Konami | https://en.wikipedia.org/wiki/Capcom\nPost só com texto.\n\nDe 0 a 4, quantas você acertou? Salve e mande o quiz.",
+   "sha256": "d032e58973c6df95ccfef670e9ff209481f134d0e71b44225078e4d227b93105"
+  },
+  {
+   "id": "X25",
+   "data": "2026-12-20",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-20_2_X25.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-20_2_X25.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X26",
+   "data": "2026-12-20",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-20_3_X26.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-20_3_X26.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "SV14",
+   "data": "2026-12-20",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V14/story_V14_pergunta.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V14/story_V14_pergunta.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F15",
+   "data": "2026-12-21",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F15/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F15/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F15/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F15/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F15/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F15/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F15/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F15/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F15/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F15/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F15/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F15/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F15/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F15/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F15/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F15/slide08.jpg"
+   ],
+   "legenda": "Antes do salvamento automático, guardar progresso dava trabalho.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 07/12/2026): https://en.wikipedia.org/wiki/Saved_game | https://en.wikipedia.org/wiki/Metroid_(video_game) | https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game) | https://en.wikipedia.org/wiki/PlayStation_technical_specifications\nPost só com texto. As situações do dia a dia são brincadeira nossa.\n\nQual save perdido ainda dói? Salve e marque o culpado.",
+   "sha256": "2e8c7c1ace9b849f575d4c0f1ba743171574c926437948d780b5b040f9e711f0"
+  },
+  {
+   "id": "X27",
+   "data": "2026-12-21",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-21_2_X27.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-21_2_X27.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X28",
+   "data": "2026-12-21",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-21_3_X28.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-21_3_X28.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "SV15",
+   "data": "2026-12-21",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V15/story_V15_enquete.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V15/story_V15_enquete.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F16",
+   "data": "2026-12-22",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F16/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F16/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F16/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F16/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F16/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F16/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F16/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F16/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F16/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F16/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F16/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F16/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F16/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F16/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F16/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F16/slide08.jpg"
+   ],
+   "legenda": "Pistola, bazuca, câmera, impressora e bongô: tudo isso se ligava num videogame.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 07/12/2026): https://en.wikipedia.org/wiki/NES_Zapper | https://en.wikipedia.org/wiki/Super_Scope | https://en.wikipedia.org/wiki/Game_Boy_Camera | https://en.wikipedia.org/wiki/Game_Boy_Printer | https://en.wikipedia.org/wiki/GameCube_accessories\nFotos: Evan-Amos, Wikimedia Commons, domínio público. Bongôs: Digital Game Museum, Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), \"Donkey Kong bongos\" (https://commons.wikimedia.org/wiki/File:Donkey_Kong_bongos.jpg), redimensionada, com fundo desfocado.\n\nQual desses você teve? Salve e compartilhe.",
+   "sha256": "7bba34eec7e70e3940141d4bda1a6f16ee4a6254702c91b0a9c45d1915a14985"
+  },
+  {
+   "id": "X29",
+   "data": "2026-12-22",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-22_2_X29.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-22_2_X29.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X30",
+   "data": "2026-12-22",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-22_3_X30.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-22_3_X30.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "SV16",
+   "data": "2026-12-22",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V16/story_V16_enquete.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V16/story_V16_enquete.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F17",
+   "data": "2026-12-23",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F17/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F17/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F17/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F17/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F17/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F17/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F17/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F17/slide08.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F17/slide09.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F17/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F17/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F17/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F17/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F17/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F17/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F17/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F17/slide08.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F17/slide09.jpg"
+   ],
+   "legenda": "A gaveta de cabos, explicada.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 07/12/2026): https://en.wikipedia.org/wiki/RF_modulator | https://en.wikipedia.org/wiki/Composite_video | https://en.wikipedia.org/wiki/S-Video | https://en.wikipedia.org/wiki/Component_video | https://en.wikipedia.org/wiki/SCART | https://en.wikipedia.org/wiki/HDMI\nGuia a partir das fontes, não é teste de aparelho. Fotos: Evan-Amos, Wikimedia Commons, domínio público. SCART: Dmitry Makeev, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), https://commons.wikimedia.org/wiki/File:SCART_connector.jpg, redimensionada, com fundo desfocado; o slide com essa foto segue a mesma licença.\n\nQual cabo você usava? Salve para a hora de montar.",
+   "sha256": "1ba0da263053e21a2ba0d638b9bb91a23ddde5ead54880b624973de5b64be1df"
+  },
+  {
+   "id": "X31",
+   "data": "2026-12-23",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-23_2_X31.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-23_2_X31.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X32",
+   "data": "2026-12-23",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-23_3_X32.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-23_3_X32.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "SV17",
+   "data": "2026-12-23",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V17/story_V17_pergunta.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V17/story_V17_pergunta.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F18",
+   "data": "2026-12-24",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F18/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F18/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F18/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F18/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F18/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F18/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F18/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F18/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F18/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F18/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F18/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F18/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F18/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F18/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F18/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F18/slide08.jpg"
+   ],
+   "legenda": "Natal e videogame andam juntos há muito tempo.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 07/12/2026): https://en.wikipedia.org/wiki/Pong | https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial_(video_game) | https://en.wikipedia.org/wiki/Game_Boy | https://en.wikipedia.org/wiki/Daze_Before_Christmas | https://en.wikipedia.org/wiki/Christmas_Nights\nFoto do Pong de casa (Sears Tele-Games): Evan-Amos, Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/), https://commons.wikimedia.org/wiki/File:TeleGames-Atari-Pong.jpg, redimensionada, com fundo desfocado e escurecido; o slide com essa foto segue a mesma licença.\n\nQual jogo lembra o seu Natal? Boas festas.",
+   "sha256": "4059844ae895a47cc6bcb9a11fd03a9b285e6386b340ff86ab257d0dd296cd5d"
+  },
+  {
+   "id": "X33",
+   "data": "2026-12-24",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-24_2_X33.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-24_2_X33.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X34",
+   "data": "2026-12-24",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-24_3_X34.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-24_3_X34.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "SV18",
+   "data": "2026-12-24",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V18/story_V18_pergunta.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V18/story_V18_pergunta.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F19",
+   "data": "2026-12-25",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F19/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F19/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F19/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F19/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F19/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F19/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F19/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F19/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F19/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F19/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F19/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F19/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F19/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F19/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F19/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F19/slide08.jpg"
+   ],
+   "legenda": "Feliz Natal! Qual desses esteve na sua lista de pedidos?\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 07/12/2026): https://en.wikipedia.org/wiki/Nintendo_64 | https://en.wikipedia.org/wiki/PlayStation_2 | https://en.wikipedia.org/wiki/Xbox_(console) | https://en.wikipedia.org/wiki/GameCube | https://en.wikipedia.org/wiki/Wii\nDatas e preços de lançamento nos EUA ou na América do Norte, em dólar, sem correção de inflação. No Brasil, datas e preços foram outros. Fotos: Evan-Amos, Wikimedia Commons, domínio público.\n\nQual você pediu? Boas festas.",
+   "sha256": "a445a5e32da399ce04aca4c55b4706888ba0dea873cc1879f3ef94f64611a827"
+  },
+  {
+   "id": "X35",
+   "data": "2026-12-25",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-25_2_X35.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-25_2_X35.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X36",
+   "data": "2026-12-25",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-25_3_X36.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-25_3_X36.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "SV19",
+   "data": "2026-12-25",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V19/story_V19_pergunta.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V19/story_V19_pergunta.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "F20",
+   "data": "2026-12-26",
+   "slot": "feed12",
+   "tipo": "carrossel",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/F20/slide01.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F20/slide02.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F20/slide03.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F20/slide04.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F20/slide05.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F20/slide06.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F20/slide07.jpg",
+    "https://criptopure.kairolopes.com.br/p2/F20/slide08.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F20/slide01.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F20/slide02.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F20/slide03.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F20/slide04.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F20/slide05.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F20/slide06.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F20/slide07.jpg",
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/F20/slide08.jpg"
+   ],
+   "legenda": "Tem código que fica na cabeça para sempre.\n\nDados segundo a Wikipédia em inglês (fonte secundária, acesso em 07/12/2026): https://en.wikipedia.org/wiki/Konami_Code | https://en.wikipedia.org/wiki/Metroid_(video_game) | https://en.wikipedia.org/wiki/Minus_World\nPost só com texto. Não testamos os códigos: é o que dizem as fontes, nas versões citadas.\n\nQual você sabe de cabeça? Salve e compartilhe.",
+   "sha256": "f47a1acf8be9b333f716ea2ade365cca2e6701f1da6dc704b354c78d89f97f7f"
+  },
+  {
+   "id": "X37",
+   "data": "2026-12-26",
+   "slot": "story10",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-26_2_X37.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-26_2_X37.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "X38",
+   "data": "2026-12-26",
+   "slot": "story16",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/stories/2026-12-26_3_X38.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/stories/2026-12-26_3_X38.jpg"
+   ],
+   "legenda": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "id": "SV20",
+   "data": "2026-12-26",
+   "slot": "story1930",
+   "tipo": "story",
+   "status": "aprovado",
+   "imagens": [
+    "https://criptopure.kairolopes.com.br/p2/V20/story_V20_pergunta.jpg"
+   ],
+   "imagens_alt": [
+    "https://raw.githubusercontent.com/kairolopes/criptopure-posts/main/p2/V20/story_V20_pergunta.jpg"
    ],
    "legenda": "",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
